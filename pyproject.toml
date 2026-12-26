@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sigma-llm-planner"
+version = "1.0.0"
+description = "SIGMA-SSD-TIER Local GGUF & MoE Memory/NVMe Cold-Tier Capacity Planner, Binary Header Inspector & MCP 2025-11-25 Server"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "ZeroPx Sovereign Systems", email = "commercial@zeropx.ai"}]
+dependencies = []
+
+[project.scripts]
+sigma-llm-planner = "sigma_llm_planner.cli:main"
+sigma-llm-planner-mcp = "sigma_llm_planner.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/NixEngine/sigma-llm-planner"
+Repository = "https://github.com/NixEngine/sigma-llm-planner"
+Issues = "https://github.com/NixEngine/sigma-llm-planner/issues"

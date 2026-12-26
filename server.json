@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nixengine/sigma-llm-planner",
+  "title": "SIGMA-SSD-TIER GGUF & MoE Memory/NVMe Cold-Tier Planner MCP",
+  "description": "Zero-copy GGUF v2/v3 header inspector and RAM/UMA/NVMe cold-tier planner for Dense and MoE LLMs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/NixEngine/sigma-llm-planner",
+  "repository": {
+    "url": "https://github.com/NixEngine/sigma-llm-planner",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "sigma-llm-planner",
+      "version": "1.0.0",
+      "fileSha256": "b5ffd6c3372151d222ea2ba6c29e0a393c4151ca2a0cf3c6a68b506d2cc8da57",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
